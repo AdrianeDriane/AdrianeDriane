@@ -42,7 +42,7 @@ STACK = [
     ("Backend", [
         ("Node.js", "nodedotjs", "#5FA04E"),
         ("Express", "express", NEUTRAL),
-        ("NestJS", "nestjs", "#E0234E"),
+        (".NET", "dotnet", "#6E4BE0"),
     ]),
     ("Data", [
         ("PostgreSQL", "postgresql", "#4169E1"),
@@ -53,6 +53,7 @@ STACK = [
         ("AI Integrations", "oct-sparkle-fill-16", "#a371f7"),
         ("Claude Code", "claude", "#D97757"),
         ("Codex", "oct-terminal-16", NEUTRAL),
+        ("Antigravity", "oct-rocket-16", "#4285F4"),
     ]),
 ]
 SPORTS = [("🏀", "Basketball"), ("⚽", "Football"), ("🥊", "MMA")]
@@ -100,7 +101,7 @@ HEADER = f"""<div class="wrap">
     <p class="hello"><span class="name">Hello, I'm Adriane</span><span class="rocket">🚀</span></p>
     <p class="tagline">Building high‑impact, feature‑rich software.</p>
     <p class="focus">Full‑stack<b>•</b>AI integrations<b>•</b>AI‑assisted engineering</p>
-    <span class="role"><span class="dot"></span>Software Engineer @ Pacific Equities</span>
+    <span class="role"><span class="dot"></span>Software Engineer · Open to work</span>
   </section>
   <section>
     <h2 class="field">{icon("oct-stack-16", NEUTRAL, 16)}Tech Stack</h2>
@@ -119,7 +120,7 @@ FOOTER = f"""<div class="wrap">
 </div>"""
 
 PARTS = {
-    "header": (HEADER, "Adriane: Building high-impact, feature-rich software. Software Engineer @ Pacific Equities."),
+    "header": (HEADER, "Adriane: Building high-impact, feature-rich software. Software Engineer, open to work."),
     "footer": (FOOTER, "Off-hours: Sports nerd. I love watching basketball, football and MMA."),
 }
 

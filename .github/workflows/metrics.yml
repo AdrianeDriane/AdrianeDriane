@@ -21,10 +21,10 @@ jobs:
           
           config_timezone: Asia/Manila
 
-          # Default is "0, 8 + 11%", which leaves a big blank gap before footer.svg.
-          # Height is measured on GitHub's Linux runner; macOS/Windows fonts render
-          # ~15px taller, so 10 clipped the "Last updated" line. 36 leaves room.
-          config_padding: 0, 36
+          # Extra height added to what GitHub's Linux runner measures. Viewers'
+          # fonts render the text taller: macOS ~15px, Windows (Segoe UI) ~43px.
+          # 36 clipped the footer on Windows; 50 fits it with a few px to spare.
+          config_padding: 0, 50
           
           # Isometric contribution calendar (streaks + commits/day)
           plugin_isocalendar: yes
